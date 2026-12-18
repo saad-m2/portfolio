@@ -62,7 +62,6 @@ export const PROFILE = {
   bio: 'B.Sc. Computer Science student at Saarland University with production experience building Retrieval-Augmented Generation pipelines, Python/FastAPI backends, React/TypeScript applications, and hardened desktop software. Focused on measurable retrieval quality, clean architecture, and testable code.',
   location: 'Saarbrücken, Germany',
   timezone: 'Europe/Berlin',
-  availability: 'Open to Werkstudent, Internships & Thesis Collaboration',
   email: 'saadm.20483@gmail.com',
   github: 'https://github.com/saad-m2',
   githubHandle: 'saad-m2',

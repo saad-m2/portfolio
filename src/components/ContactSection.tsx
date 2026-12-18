@@ -48,9 +48,8 @@ export function ContactSection({ onOpenPalette }: ContactSectionProps) {
             className="mt-4 max-w-xl text-sm leading-relaxed sm:text-base"
             style={{ color: 'var(--fg-muted)' }}
           >
-            Currently based in {PROFILE.location} and open to Werkstudent positions, software &
-            ML engineering internships, and thesis collaborations. Reach out directly via email or
-            explore my code on GitHub.
+            Based in {PROFILE.location}. Feel free to reach out directly via email or explore my
+            projects and code on GitHub.
           </p>
 
           {/* Actions */}
